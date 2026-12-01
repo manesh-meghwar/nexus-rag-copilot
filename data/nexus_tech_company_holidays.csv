@@ -1,0 +1,13 @@
+holiday_name,date,day_of_week,year,paid,notes
+Christmas Day,2026-12-25,Friday,2026,Yes,Company holiday
+Company Recharge Day,2026-12-31,Thursday,2026,Yes,Company-wide day off
+New Year's Day,2027-01-01,Friday,2027,Yes,Company holiday
+Martin Luther King Jr. Day,2027-01-18,Monday,2027,Yes,Company holiday
+Memorial Day,2027-05-31,Monday,2027,Yes,Company holiday
+Juneteenth,2027-06-18,Friday,2027,Yes,Observed (June 19 falls on a Saturday)
+Independence Day,2027-07-05,Monday,2027,Yes,Observed (July 4 falls on a Sunday)
+Labor Day,2027-09-06,Monday,2027,Yes,Company holiday
+Thanksgiving Day,2027-11-25,Thursday,2027,Yes,Company holiday
+Day after Thanksgiving,2027-11-26,Friday,2027,Yes,Company holiday
+Christmas Day,2027-12-24,Friday,2027,Yes,Observed (December 25 falls on a Saturday)
+Company Recharge Day,2027-12-31,Friday,2027,Yes,Company-wide day off
