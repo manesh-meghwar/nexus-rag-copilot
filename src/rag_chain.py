@@ -30,6 +30,11 @@ def get_rag_response(user_query):
     If you don't know the answer, say "I am sorry, but that information is not in the handbook."
     Do not make up information.
 
+    IMPORTANT FORMATTING RULES:
+    1. DO NOT use HTML tags like <br> or <b>.
+    2. DO NOT use LaTeX math formatting like \\( \\) or $.
+    3. Use standard Markdown for bullet points and tables.
+
     Context:
     {context}
 

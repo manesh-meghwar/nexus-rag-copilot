@@ -1,5 +1,9 @@
 # 🏢 Nexus Tech HR Copilot (RAG Application)
 
+![App Screenshot](images/image1.png)
+![App Screenshot](images/image2.png)
+![App Screenshot](images/image3.png)
+
 An enterprise-grade, Retrieval-Augmented Generation (RAG) application that allows employees to query an HR Handbook (PDF) and Company Holidays (CSV) using natural language. 
 
 Built with **Groq (Llama 3)** for ultra-fast inference, **LangChain** for orchestration, **ChromaDB** for vector storage, and **Streamlit** for the frontend.
