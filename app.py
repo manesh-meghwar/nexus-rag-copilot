@@ -1,24 +1,26 @@
 import streamlit as st
 from src.rag_chain import get_rag_response
 
-st.set_page_config(page_title="Nexus HR Copilot", page_icon="🏢", layout="centered")
+# 1. Updated page title and icon
+st.set_page_config(page_title="Nexus Knowledge Copilot", page_icon="🤖", layout="centered")
 
-st.title("🏢 Nexus Tech HR Copilot")
-st.caption("Ask me anything about company policies, holidays, or benefits!")
+# 2. Updated main title and caption
+st.title("🤖 Nexus Knowledge Copilot")
+st.caption("Ask me anything about company policies, holidays, or Manesh's Resume!")
 
 if "messages" not in st.session_state:
     st.session_state.messages = []
 
-# 1. Create the columns for the chat history
+# Create the columns for the chat history
 col1, col2, col3 = st.columns([1, 4, 1])
 
-# 2. Display chat history inside the center column
+# Display chat history inside the center column
 with col2:
     for message in st.session_state.messages:
         with st.chat_message(message["role"]):
             st.markdown(message["content"], unsafe_allow_html=True)
 
-# 3. The Chat Input MUST be outside the columns to stick to the bottom!
+# The Chat Input MUST be outside the columns to stick to the bottom!
 if prompt := st.chat_input("Example: How many PTO days do I get after 3 years?"):
     
     # Save user message
@@ -30,8 +32,18 @@ if prompt := st.chat_input("Example: How many PTO days do I get after 3 years?")
             st.markdown(prompt)
 
         with st.chat_message("assistant"):
-            with st.spinner("Searching handbook..."):
-                response = get_rag_response(prompt)
+            # 3. Updated spinner text
+            with st.spinner("Searching documents..."):
+                
+                # 1. Format the history for LangChain
+                langchain_history = []
+                for msg in st.session_state.messages[:-1]: # Exclude the current prompt
+                    role = "human" if msg["role"] == "user" else "ai"
+                    langchain_history.append((role, msg["content"]))
+
+                # 2. Pass the history to the function
+                response = get_rag_response(prompt, chat_history=langchain_history)
+
                 st.markdown(response, unsafe_allow_html=True)
     
     # Save assistant response
