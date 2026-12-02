@@ -9,10 +9,6 @@ An enterprise-grade, Retrieval-Augmented Generation (RAG) application that allow
 
 Built with **Groq (Llama 3)** for ultra-fast inference, **LangChain** for orchestration, **ChromaDB** for vector storage, and **Streamlit** for the frontend.
 
-## 🚀 Live Demo
-🔗 **[Insert your Render/HuggingFace Link Here]**
-
----
 
 ## 🧠 Architecture
 
