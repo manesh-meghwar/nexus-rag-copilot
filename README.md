@@ -1,4 +1,11 @@
-## 🧪 Testing the Application (For Reviewers)
+# 🏢 Nexus Tech HR Copilot (RAG Application)
+
+![App Screenshot](images/image1.png)
+![App Screenshot](images/image2.png)
+![App Screenshot](images/image3.png)
+
+
+## 🧪 Testing For Reviewers
 
 To verify the RAG system is working correctly (and not hallucinating), try asking the chatbot the following questions:
 
